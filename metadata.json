@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Wishlist TMA (WishGram)",
+  "description": "Интерактивный Telegram Mini App виш-листа с режимом «Подарки сейчас», тайным бронированием, сбором вскладчину и бизнес-стратегией питча для команды Telegram / TON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
